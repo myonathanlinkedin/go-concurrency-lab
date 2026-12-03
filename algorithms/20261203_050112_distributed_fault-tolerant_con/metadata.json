@@ -1,0 +1,12 @@
+{
+  "topic": "Distributed Fault-Tolerant Consensus Protocol for Fuzzy Multi-Agent Systems",
+  "language": "Go",
+  "extension": ".go",
+  "category": "go",
+  "timestamp_utc": "2026-12-03T05:01:12.316416+00:00",
+  "source_file": "main.go",
+  "files": [
+    "core.go",
+    "main.go"
+  ]
+}

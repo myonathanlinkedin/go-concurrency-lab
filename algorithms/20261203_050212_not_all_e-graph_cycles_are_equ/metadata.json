@@ -1,0 +1,12 @@
+{
+  "topic": "Not All E-Graph Cycles Are Equal: Identifying Removable Cycles for Extraction",
+  "language": "Go",
+  "extension": ".go",
+  "category": "go",
+  "timestamp_utc": "2026-12-03T05:02:12.359980+00:00",
+  "source_file": "main.go",
+  "files": [
+    "core.go",
+    "main.go"
+  ]
+}

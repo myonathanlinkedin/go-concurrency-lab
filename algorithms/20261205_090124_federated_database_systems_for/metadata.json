@@ -1,0 +1,12 @@
+{
+  "topic": "Federated database systems for managing distributed, heterogeneous, and autonomous databases",
+  "language": "Go",
+  "extension": ".go",
+  "category": "go",
+  "timestamp_utc": "2026-12-05T09:01:24.567752+00:00",
+  "source_file": "main.go",
+  "files": [
+    "core.go",
+    "main.go"
+  ]
+}

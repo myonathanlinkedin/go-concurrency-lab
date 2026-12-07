@@ -1,0 +1,12 @@
+{
+  "topic": "An Algorithm to Find the Shortest Path through Obstacles of Arbitrary Shapes and Positions in 2D",
+  "language": "Go",
+  "extension": ".go",
+  "category": "go",
+  "timestamp_utc": "2026-12-07T05:01:40.987691+00:00",
+  "source_file": "main.go",
+  "files": [
+    "core.go",
+    "main.go"
+  ]
+}

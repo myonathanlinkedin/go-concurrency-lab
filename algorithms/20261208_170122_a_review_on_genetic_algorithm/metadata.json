@@ -1,0 +1,12 @@
+{
+  "topic": "A review on genetic algorithm: past, present, and future",
+  "language": "Go",
+  "extension": ".go",
+  "category": "go",
+  "timestamp_utc": "2026-12-08T17:01:22.376778+00:00",
+  "source_file": "main.go",
+  "files": [
+    "core.go",
+    "main.go"
+  ]
+}

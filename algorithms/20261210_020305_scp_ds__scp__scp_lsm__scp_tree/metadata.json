@@ -1,0 +1,12 @@
+{
+  "topic": "scp DS /scp \u2010 scp LSM /scp \u2010Tree: scp SSTable /scp \u2010Decoupled scp LSM /scp \u2010Tree",
+  "language": "Go",
+  "extension": ".go",
+  "category": "go",
+  "timestamp_utc": "2026-12-10T02:03:05.413382+00:00",
+  "source_file": "main.go",
+  "files": [
+    "core.go",
+    "main.go"
+  ]
+}

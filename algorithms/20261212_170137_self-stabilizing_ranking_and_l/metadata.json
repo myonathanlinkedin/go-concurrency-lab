@@ -1,0 +1,12 @@
+{
+  "topic": "Self-Stabilizing Ranking and Leader Election with Distributed Dual Bases",
+  "language": "Go",
+  "extension": ".go",
+  "category": "go",
+  "timestamp_utc": "2026-12-12T17:01:37.986477+00:00",
+  "source_file": "main.go",
+  "files": [
+    "core.go",
+    "main.go"
+  ]
+}

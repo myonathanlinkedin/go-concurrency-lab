@@ -1,0 +1,13 @@
+{
+  "topic": "StratumEngine: Evolution of Development Priorities in a Key-value Store Serving Large-scale",
+  "language": "Go",
+  "extension": ".go",
+  "category": "go",
+  "timestamp_utc": "2026-12-13T21:01:45.984964+00:00",
+  "source_file": "main.go",
+  "files": [
+    "types.go",
+    "engine.go",
+    "main.go"
+  ]
+}

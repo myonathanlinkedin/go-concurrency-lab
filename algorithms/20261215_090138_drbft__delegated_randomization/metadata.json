@@ -1,0 +1,12 @@
+{
+  "topic": "DRBFT: Delegated randomization Byzantine fault tolerance consensus protocol for blockchains",
+  "language": "Go",
+  "extension": ".go",
+  "category": "go",
+  "timestamp_utc": "2026-12-15T09:01:38.249831+00:00",
+  "source_file": "main.go",
+  "files": [
+    "core.go",
+    "main.go"
+  ]
+}

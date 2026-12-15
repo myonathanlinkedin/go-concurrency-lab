@@ -1,0 +1,12 @@
+{
+  "topic": "An Algorithm for Least-Squares Estimation of Nonlinear Parameters",
+  "language": "Go",
+  "extension": ".go",
+  "category": "go",
+  "timestamp_utc": "2026-12-15T11:02:37.372919+00:00",
+  "source_file": "main.go",
+  "files": [
+    "core.go",
+    "main.go"
+  ]
+}

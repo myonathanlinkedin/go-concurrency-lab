@@ -1,0 +1,12 @@
+{
+  "topic": "Performance Optimization Technology of Fault Tolerance Mechanism in Distributed System Based",
+  "language": "Go",
+  "extension": ".go",
+  "category": "go",
+  "timestamp_utc": "2026-12-16T02:02:42.346883+00:00",
+  "source_file": "main.go",
+  "files": [
+    "core.go",
+    "main.go"
+  ]
+}

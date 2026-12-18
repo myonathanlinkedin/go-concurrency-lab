@@ -1,0 +1,12 @@
+{
+  "topic": "Mash: fast genome and metagenome distance estimation using MinHash",
+  "language": "Go",
+  "extension": ".go",
+  "category": "go",
+  "timestamp_utc": "2026-12-18T13:01:33.486538+00:00",
+  "source_file": "main.go",
+  "files": [
+    "core.go",
+    "main.go"
+  ]
+}

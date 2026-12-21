@@ -1,0 +1,12 @@
+{
+  "topic": "An FPTAS for Dynamic Multiobjective Shortest Path Problems",
+  "language": "Go",
+  "extension": ".go",
+  "category": "go",
+  "timestamp_utc": "2026-12-21T17:02:13.510591+00:00",
+  "source_file": "main.go",
+  "files": [
+    "core.go",
+    "main.go"
+  ]
+}

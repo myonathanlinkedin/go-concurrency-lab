@@ -1,0 +1,12 @@
+{
+  "topic": "The ethics of algorithms: Mapping the debate",
+  "language": "Go",
+  "extension": ".go",
+  "category": "go",
+  "timestamp_utc": "2026-12-29T20:02:41.585425+00:00",
+  "source_file": "main.go",
+  "files": [
+    "core.go",
+    "main.go"
+  ]
+}

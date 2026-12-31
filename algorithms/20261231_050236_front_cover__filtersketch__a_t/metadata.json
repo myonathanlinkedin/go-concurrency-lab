@@ -1,0 +1,12 @@
+{
+  "topic": "Front Cover: Filter\u2010Sketch: A two\u2010layer sketch for entropy estimation in the data plane",
+  "language": "Go",
+  "extension": ".go",
+  "category": "go",
+  "timestamp_utc": "2026-12-31T05:02:36.143116+00:00",
+  "source_file": "main.go",
+  "files": [
+    "core.go",
+    "main.go"
+  ]
+}

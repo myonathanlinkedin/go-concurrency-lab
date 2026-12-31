@@ -1,0 +1,12 @@
+{
+  "topic": "An Optimal Memory Lower Bound for Learning Parity with Noise",
+  "language": "Go",
+  "extension": ".go",
+  "category": "go",
+  "timestamp_utc": "2026-12-31T20:02:33.465841+00:00",
+  "source_file": "main.go",
+  "files": [
+    "core.go",
+    "main.go"
+  ]
+}

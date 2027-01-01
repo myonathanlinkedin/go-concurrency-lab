@@ -1,0 +1,12 @@
+{
+  "topic": "MICA: A Holistic Approach to Fast In-Memory Key-Value Storage",
+  "language": "Go",
+  "extension": ".go",
+  "category": "go",
+  "timestamp_utc": "2027-01-01T05:02:08.448028+00:00",
+  "source_file": "main.go",
+  "files": [
+    "core.go",
+    "main.go"
+  ]
+}

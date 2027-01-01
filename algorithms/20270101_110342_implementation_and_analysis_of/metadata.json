@@ -1,0 +1,12 @@
+{
+  "topic": "Implementation and Analysis of Distributed Cache Architecture Between Virtual Machines",
+  "language": "Go",
+  "extension": ".go",
+  "category": "go",
+  "timestamp_utc": "2027-01-01T11:03:42.271169+00:00",
+  "source_file": "main.go",
+  "files": [
+    "core.go",
+    "main.go"
+  ]
+}
